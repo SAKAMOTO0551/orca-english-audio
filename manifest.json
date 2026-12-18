@@ -1,0 +1,57 @@
+{
+ "updated": "2026-12-19",
+ "episodes": [
+  {
+   "id": "ep01",
+   "no": 1,
+   "level": 1,
+   "title_ja": "任せる・進める",
+   "title": "Leave it to you",
+   "ver": "f2d7b3b8bd64",
+   "files": [
+    "episode.json",
+    "listen.ogg",
+    "talk.ogg"
+   ]
+  },
+  {
+   "id": "ep02",
+   "no": 2,
+   "level": 1,
+   "title_ja": "進み具合を確認する",
+   "title": "Check progress",
+   "ver": "eedf3149783f",
+   "files": [
+    "episode.json",
+    "listen.ogg",
+    "talk.ogg"
+   ]
+  },
+  {
+   "id": "ep03",
+   "no": 3,
+   "level": 1,
+   "title_ja": "賛成する・やんわり反対する",
+   "title": "Agree and push back",
+   "ver": "1c574a8c7b03",
+   "files": [
+    "episode.json",
+    "listen.ogg",
+    "talk.ogg"
+   ]
+  },
+  {
+   "id": "ep04",
+   "no": 4,
+   "level": 1,
+   "title_ja": "優先順位をつける",
+   "title": "Set priorities",
+   "ver": "1ff816d1e1ff",
+   "files": [
+    "episode.json",
+    "listen.ogg",
+    "talk.ogg"
+   ]
+  }
+ ]
+}
